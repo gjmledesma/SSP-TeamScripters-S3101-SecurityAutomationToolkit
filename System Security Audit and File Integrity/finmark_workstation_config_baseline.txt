@@ -1,0 +1,106 @@
+FINMARK CORPORATION
+IT OPERATIONS DEPARTMENT
+WORKSTATION CONFIGURATION RECORD
+
+==================================================
+ASSET INFORMATION
+==================================================
+
+Device ID: FM-WS-014
+Device Name: FIN-OPS-WS014
+Department: Finance Operations
+Assigned Location: Main Office
+Device Type: Workstation
+Environment: Production
+Asset Status: Active
+
+==================================================
+SYSTEM INFORMATION
+==================================================
+
+Operating System: Windows 11 Pro
+System Architecture: 64-bit
+Primary Storage: 512 GB SSD
+Memory: 16 GB
+Automatic System Updates: Enabled
+Last System Update: 2026-09-25
+
+==================================================
+NETWORK CONFIGURATION
+==================================================
+
+Network Connection: Corporate LAN
+Network Profile: FINMARK-CORP
+DHCP: Enabled
+DNS Configuration: Corporate Default
+Remote Access: Disabled
+File Sharing: Disabled
+
+==================================================
+SECURITY CONFIGURATION
+==================================================
+
+Windows Firewall: Enabled
+Antivirus Protection: Enabled
+Real-Time Protection: Enabled
+Security Monitoring: Enabled
+Automatic Security Updates: Enabled
+USB Storage Access: Disabled
+Guest Account: Disabled
+
+==================================================
+AUTHENTICATION SETTINGS
+==================================================
+
+User Authentication: Required
+Minimum Password Length: 12
+Password Complexity: Enabled
+Maximum Failed Login Attempts: 5
+Account Lockout Duration: 30 minutes
+Session Timeout: 15 minutes
+
+==================================================
+LOGGING AND MONITORING
+==================================================
+
+System Logging: Enabled
+Security Logging: Enabled
+Failed Login Logging: Enabled
+Successful Login Logging: Enabled
+Administrative Activity Logging: Enabled
+File Access Logging: Enabled
+Log Retention Period: 90 days
+
+==================================================
+BACKUP AND RECOVERY
+==================================================
+
+Automatic Backup: Enabled
+Backup Schedule: Daily
+Backup Location: Corporate Backup Server
+Last Successful Backup: 2026-09-29
+Recovery Configuration: Enabled
+
+==================================================
+CONFIGURATION MANAGEMENT
+==================================================
+
+Configuration Version: 1.0
+Configuration Status: Approved
+Last Approved Review: 2026-09-30
+Reviewed By: FinMark IT Operations
+Next Scheduled Review: 2026-10-30
+
+==================================================
+SECURITY NOTICE
+==================================================
+
+This configuration represents the approved baseline
+for workstation FM-WS-014.
+
+Changes to security, authentication, network, logging,
+or system settings must be authorized by FinMark IT
+Operations.
+
+Unexpected changes to this configuration should be
+identified and reviewed as a potential security concern.
