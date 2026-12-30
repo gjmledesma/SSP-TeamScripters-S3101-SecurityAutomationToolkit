@@ -1,0 +1,301 @@
+timestamp,event_id,source_ip,username,event_type,status,resource,details,After-Hours Check
+10/6/2026 7:32,EVT-0001,10.10.2.57,rgarcia,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/6/2026 7:42,EVT-0002,10.10.2.44,dlim,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/6/2026 8:43,EVT-0003,10.10.2.22,asantos,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/6/2026 9:35,EVT-0004,10.10.2.31,mcruz,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/6/2026 9:52,EVT-0005,10.10.2.31,mcruz,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/6/2026 10:06,EVT-0006,10.10.2.18,admin,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/6/2026 10:14,EVT-0007,10.10.2.15,mcruz,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/6/2026 10:23,EVT-0008,10.10.2.57,rgarcia,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/6/2026 10:36,EVT-0009,10.10.2.31,admin,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/6/2026 11:54,EVT-0010,10.10.2.31,admin,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/6/2026 11:54,EVT-0011,10.10.2.57,rgarcia,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/6/2026 12:10,EVT-0012,10.10.2.15,rgarcia,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/6/2026 13:24,EVT-0013,10.10.2.15,rgarcia,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/6/2026 13:26,EVT-0014,10.10.2.44,jreyes,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/6/2026 14:08,EVT-0015,10.10.2.15,jreyes,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/6/2026 14:14,EVT-0016,10.10.2.57,mcruz,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/6/2026 14:38,EVT-0017,10.10.2.18,rgarcia,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/6/2026 15:07,EVT-0018,10.10.2.22,rgarcia,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/6/2026 15:26,EVT-0019,10.10.2.44,dlim,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/6/2026 15:31,EVT-0020,10.10.2.18,asantos,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/6/2026 16:14,EVT-0021,10.10.2.18,mcruz,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/6/2026 17:03,EVT-0022,10.10.2.44,jreyes,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/6/2026 17:17,EVT-0023,10.10.2.22,asantos,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/6/2026 17:38,EVT-0024,10.10.2.31,dlim,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/6/2026 17:46,EVT-0025,10.10.2.15,admin,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/6/2026 18:04,EVT-0026,10.10.2.18,asantos,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/6/2026 18:51,EVT-0027,10.10.2.44,rgarcia,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/6/2026 19:02,EVT-0028,10.10.2.31,rgarcia,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/6/2026 19:07,EVT-0029,10.10.2.22,rgarcia,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/6/2026 19:18,EVT-0030,10.10.2.57,dlim,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/6/2026 21:06,EVT-0031,10.10.2.44,jreyes,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/6/2026 21:28,EVT-0032,10.10.2.57,rgarcia,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/6/2026 22:09,EVT-0033,10.10.2.18,jreyes,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/6/2026 22:22,EVT-0034,10.10.2.31,jreyes,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/6/2026 22:26,EVT-0035,10.10.2.31,admin,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/6/2026 22:38,EVT-0036,10.10.2.44,dlim,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/6/2026 22:51,EVT-0037,10.10.2.18,admin,LOGIN,SUCCESS,payroll_records,User login successful,DETECTED
+10/6/2026 23:04,EVT-0038,10.10.2.22,dlim,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/6/2026 23:28,EVT-0039,10.10.2.31,asantos,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/6/2026 23:58,EVT-0040,10.10.2.44,rgarcia,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/7/2026 0:26,EVT-0041,10.10.2.22,rgarcia,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/7/2026 0:35,EVT-0042,10.10.2.44,jreyes,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/7/2026 0:35,EVT-0043,10.10.2.22,mcruz,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/7/2026 1:18,EVT-0044,10.10.2.15,mcruz,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/7/2026 1:39,EVT-0045,10.10.2.31,jreyes,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/7/2026 1:41,EVT-0046,10.10.2.31,rgarcia,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/7/2026 1:43,EVT-0047,10.10.2.18,admin,FILE_READ,SUCCESS,FIN-OPS-WS014,File read,EXCLUDED
+10/7/2026 2:19,EVT-0048,10.10.2.18,asantos,FILE_READ,SUCCESS,FIN-OPS-WS014,File read,EXCLUDED
+10/7/2026 2:24,EVT-0049,10.10.2.44,rgarcia,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,DETECTED
+10/7/2026 2:33,EVT-0050,10.10.2.22,rgarcia,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/7/2026 3:18,EVT-0051,10.10.2.15,mcruz,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/7/2026 3:20,EVT-0052,10.10.2.22,admin,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/7/2026 3:29,EVT-0053,10.10.2.57,admin,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/7/2026 4:32,EVT-0054,10.10.2.44,asantos,LOGIN,SUCCESS,finance_shared,User login successful,DETECTED
+10/7/2026 4:46,EVT-0055,10.10.2.57,rgarcia,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,DETECTED
+10/7/2026 5:23,EVT-0056,10.10.2.57,admin,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/7/2026 5:41,EVT-0057,10.10.2.57,admin,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/7/2026 6:12,EVT-0058,10.10.2.18,admin,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/7/2026 7:36,EVT-0059,10.10.2.44,asantos,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/7/2026 8:14,EVT-0060,10.10.2.44,jreyes,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/7/2026 8:20,EVT-0061,10.10.2.22,admin,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/7/2026 8:40,EVT-0062,10.10.2.18,mcruz,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/7/2026 8:45,EVT-0063,10.10.2.18,dlim,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/7/2026 8:55,EVT-0064,10.10.2.15,asantos,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+2026-10-07 09:15:00,EVT-0065,10.10.2.31,mcruz,LOGIN,FAILED,FIN-OPS-WS014,Invalid password,EXCLUDED
+2026-10-07 09:15:35,EVT-0066,10.10.2.31,mcruz,LOGIN,FAILED,FIN-OPS-WS014,Invalid password,EXCLUDED
+2026-10-07 09:16:10,EVT-0067,10.10.2.31,mcruz,LOGIN,FAILED,FIN-OPS-WS014,Invalid password,EXCLUDED
+2026-10-07 09:16:45,EVT-0068,10.10.2.31,mcruz,LOGIN,FAILED,FIN-OPS-WS014,Invalid password,EXCLUDED
+2026-10-07 09:17:20,EVT-0069,10.10.2.31,mcruz,LOGIN,FAILED,FIN-OPS-WS014,Invalid password,EXCLUDED
+2026-10-07 09:17:55,EVT-0070,10.10.2.31,mcruz,LOGIN,FAILED,FIN-OPS-WS014,Invalid password,EXCLUDED
+10/7/2026 9:56,EVT-0071,10.10.2.44,admin,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/7/2026 11:13,EVT-0072,10.10.2.57,jreyes,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/7/2026 12:09,EVT-0073,10.10.2.22,jreyes,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/7/2026 12:10,EVT-0074,10.10.2.22,mcruz,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/7/2026 12:13,EVT-0075,10.10.2.15,asantos,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/7/2026 12:15,EVT-0076,10.10.2.57,jreyes,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/7/2026 12:31,EVT-0077,10.10.2.22,asantos,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/7/2026 12:33,EVT-0078,10.10.2.57,mcruz,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/7/2026 12:37,EVT-0079,10.10.2.31,admin,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/7/2026 13:18,EVT-0080,10.10.2.18,rgarcia,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/7/2026 13:47,EVT-0081,10.10.2.18,asantos,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/7/2026 13:52,EVT-0082,10.10.2.44,rgarcia,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/7/2026 14:15,EVT-0083,10.10.2.44,mcruz,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/7/2026 14:51,EVT-0084,10.10.2.15,asantos,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/7/2026 14:52,EVT-0085,10.10.2.22,rgarcia,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/7/2026 14:59,EVT-0086,10.10.2.44,dlim,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/7/2026 15:31,EVT-0087,10.10.2.18,dlim,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/7/2026 16:24,EVT-0088,10.10.2.57,mcruz,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/7/2026 16:34,EVT-0089,10.10.2.31,asantos,FILE_READ,SUCCESS,FIN-OPS-WS014,File read,EXCLUDED
+10/7/2026 16:44,EVT-0090,10.10.2.15,dlim,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/7/2026 16:53,EVT-0091,10.10.2.44,asantos,FILE_READ,SUCCESS,FIN-OPS-WS014,File read,EXCLUDED
+10/7/2026 16:58,EVT-0092,10.10.2.31,rgarcia,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/7/2026 16:59,EVT-0093,10.10.2.18,asantos,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/7/2026 17:26,EVT-0094,10.10.2.18,jreyes,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/7/2026 17:35,EVT-0095,10.10.2.22,admin,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/7/2026 18:07,EVT-0096,10.10.2.22,asantos,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/7/2026 18:53,EVT-0097,10.10.2.57,asantos,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/7/2026 19:21,EVT-0098,10.10.2.18,dlim,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/7/2026 20:05,EVT-0099,10.10.2.22,admin,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/7/2026 20:12,EVT-0100,10.10.2.15,admin,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/7/2026 21:27,EVT-0101,10.10.2.44,dlim,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/7/2026 22:40,EVT-0102,10.10.2.18,jreyes,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/7/2026 23:00,EVT-0103,10.10.2.15,dlim,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/7/2026 23:19,EVT-0104,10.10.2.18,rgarcia,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/7/2026 23:28,EVT-0105,10.10.2.44,rgarcia,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/7/2026 23:42,EVT-0106,10.10.2.57,jreyes,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,DETECTED
+10/7/2026 23:57,EVT-0107,10.10.2.18,jreyes,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/8/2026 0:05,EVT-0108,10.10.2.18,jreyes,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,DETECTED
+10/8/2026 0:16,EVT-0109,10.10.2.57,jreyes,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/8/2026 0:34,EVT-0110,10.10.2.57,admin,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/8/2026 0:46,EVT-0111,10.10.2.22,jreyes,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/8/2026 1:01,EVT-0112,10.10.2.15,dlim,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/8/2026 1:26,EVT-0113,10.10.2.18,jreyes,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,DETECTED
+10/8/2026 2:05,EVT-0114,10.10.2.44,asantos,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/8/2026 2:16,EVT-0115,10.10.2.22,admin,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/8/2026 2:19,EVT-0116,10.10.2.57,asantos,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/8/2026 3:01,EVT-0117,10.10.2.15,mcruz,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/8/2026 3:24,EVT-0118,10.10.2.15,asantos,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/8/2026 3:34,EVT-0119,10.10.2.31,rgarcia,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/8/2026 3:35,EVT-0120,10.10.2.18,dlim,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/8/2026 3:37,EVT-0121,10.10.2.22,mcruz,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/8/2026 4:47,EVT-0122,10.10.2.22,admin,LOGIN,SUCCESS,payroll_records,User login successful,DETECTED
+10/8/2026 5:13,EVT-0123,10.10.2.22,mcruz,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/8/2026 5:19,EVT-0124,10.10.2.22,admin,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/8/2026 5:31,EVT-0125,10.10.2.44,mcruz,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/8/2026 6:38,EVT-0126,10.10.2.15,asantos,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/8/2026 6:50,EVT-0127,10.10.2.22,mcruz,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/8/2026 7:12,EVT-0128,10.10.2.22,asantos,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/8/2026 7:20,EVT-0129,10.10.2.22,asantos,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/8/2026 7:44,EVT-0130,10.10.2.22,jreyes,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/8/2026 7:47,EVT-0131,10.10.2.44,rgarcia,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/8/2026 9:15,EVT-0132,10.10.2.15,mcruz,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/8/2026 9:39,EVT-0133,10.10.2.31,mcruz,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/8/2026 9:50,EVT-0134,10.10.2.44,mcruz,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/8/2026 9:58,EVT-0135,10.10.2.44,admin,FILE_READ,SUCCESS,FIN-OPS-WS014,File read,EXCLUDED
+10/8/2026 10:20,EVT-0136,10.10.2.44,admin,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/8/2026 10:56,EVT-0137,10.10.2.31,mcruz,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/8/2026 10:57,EVT-0138,10.10.2.57,mcruz,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/8/2026 11:10,EVT-0139,10.10.2.22,admin,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/8/2026 11:21,EVT-0140,10.10.2.44,jreyes,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/8/2026 11:22,EVT-0141,10.10.2.22,jreyes,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/8/2026 12:03,EVT-0142,10.10.2.31,mcruz,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/8/2026 12:07,EVT-0143,10.10.2.31,mcruz,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/8/2026 13:43,EVT-0144,10.10.2.57,jreyes,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/8/2026 13:49,EVT-0145,10.10.2.31,dlim,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/8/2026 13:55,EVT-0146,10.10.2.57,admin,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/8/2026 13:55,EVT-0147,10.10.2.15,rgarcia,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/8/2026 14:02,EVT-0148,10.10.2.15,mcruz,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+2026-10-08 14:05:00,EVT-0149,10.10.2.44,admin,LOGIN,FAILED,admin_console,Invalid administrator credentials,EXCLUDED
+2026-10-08 14:05:40,EVT-0150,10.10.2.44,admin,LOGIN,FAILED,admin_console,Invalid administrator credentials,EXCLUDED
+2026-10-08 14:06:20,EVT-0151,10.10.2.44,admin,LOGIN,FAILED,admin_console,Invalid administrator credentials,EXCLUDED
+2026-10-08 14:07:00,EVT-0152,10.10.2.44,admin,LOGIN,FAILED,admin_console,Invalid administrator credentials,EXCLUDED
+2026-10-08 14:07:40,EVT-0153,10.10.2.44,admin,LOGIN,FAILED,admin_console,Invalid administrator credentials,EXCLUDED
+10/8/2026 14:19,EVT-0154,10.10.2.15,dlim,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/8/2026 15:07,EVT-0155,10.10.2.57,admin,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/8/2026 15:26,EVT-0156,10.10.2.22,jreyes,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/8/2026 16:06,EVT-0157,10.10.2.44,mcruz,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/8/2026 16:13,EVT-0158,10.10.2.57,dlim,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/8/2026 16:21,EVT-0159,10.10.2.57,kflores,FILE_ACCESS,SUCCESS,payroll_records,Sensitive payroll resource accessed,EXCLUDED
+10/8/2026 16:42,EVT-0160,10.10.2.18,rgarcia,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/8/2026 17:46,EVT-0161,10.10.2.44,dlim,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/8/2026 18:07,EVT-0162,10.10.2.15,asantos,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/8/2026 18:10,EVT-0163,10.10.2.22,admin,CONFIG_CHANGE,SUCCESS,finmark_workstation_config.txt,Security logging disabled,EXCLUDED
+10/8/2026 18:42,EVT-0164,10.10.2.44,mcruz,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/8/2026 18:45,EVT-0165,10.10.2.57,dlim,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/8/2026 19:10,EVT-0166,10.10.2.22,dlim,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/8/2026 19:13,EVT-0167,10.10.2.18,dlim,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/8/2026 20:04,EVT-0168,10.10.2.44,rgarcia,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/8/2026 20:20,EVT-0169,10.10.2.44,rgarcia,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/8/2026 21:03,EVT-0170,10.10.2.57,dlim,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/8/2026 21:12,EVT-0171,10.10.2.22,jreyes,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/8/2026 21:17,EVT-0172,10.10.2.57,rgarcia,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/8/2026 21:47,EVT-0173,10.10.2.15,rgarcia,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/8/2026 22:23,EVT-0174,10.10.2.22,admin,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/8/2026 22:38,EVT-0175,10.10.2.44,dlim,LOGIN,SUCCESS,payroll_records,User login successful,DETECTED
+10/8/2026 22:49,EVT-0176,10.10.2.18,jreyes,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/8/2026 23:16,EVT-0177,10.10.2.18,rgarcia,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/8/2026 23:17,EVT-0178,10.10.2.44,admin,LOGIN,SUCCESS,payroll_records,User login successful,DETECTED
+10/8/2026 23:55,EVT-0179,10.10.2.57,dlim,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/9/2026 0:29,EVT-0180,10.10.2.15,mcruz,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/9/2026 0:53,EVT-0181,10.10.2.44,jreyes,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/9/2026 1:04,EVT-0182,10.10.2.31,rgarcia,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/9/2026 1:19,EVT-0183,10.10.2.22,mcruz,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/9/2026 2:00,EVT-0184,10.10.2.44,dlim,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/9/2026 2:18,EVT-0185,10.10.2.44,asantos,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,DETECTED
+10/9/2026 3:31,EVT-0186,10.10.2.15,admin,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,DETECTED
+10/9/2026 4:11,EVT-0187,10.10.2.57,asantos,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/9/2026 5:12,EVT-0188,10.10.2.15,dlim,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/9/2026 5:44,EVT-0189,10.10.2.15,dlim,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/9/2026 6:43,EVT-0190,10.10.2.44,admin,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/9/2026 6:53,EVT-0191,10.10.2.31,dlim,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/9/2026 7:33,EVT-0192,10.10.2.57,dlim,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/9/2026 8:54,EVT-0193,10.10.2.57,jreyes,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/9/2026 9:47,EVT-0194,10.10.2.15,rgarcia,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/9/2026 9:49,EVT-0195,10.10.2.22,admin,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/9/2026 9:52,EVT-0196,10.10.2.44,admin,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/9/2026 10:35,EVT-0197,10.10.2.18,asantos,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/9/2026 10:50,EVT-0198,10.10.2.44,asantos,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/9/2026 11:08,EVT-0199,10.10.2.18,dlim,FILE_ACCESS,SUCCESS,payroll_records,Sensitive payroll resource accessed,EXCLUDED
+10/9/2026 11:20,EVT-0200,10.10.2.44,dlim,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/9/2026 11:34,EVT-0201,10.10.2.31,mcruz,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/9/2026 12:19,EVT-0202,10.10.2.31,mcruz,LOGIN,SUCCESS,payroll_records,User login successful,EXCLUDED
+10/9/2026 12:40,EVT-0203,10.10.2.15,admin,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/9/2026 12:53,EVT-0204,10.10.2.18,asantos,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/9/2026 13:04,EVT-0205,10.10.2.18,admin,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/9/2026 13:32,EVT-0206,10.10.2.18,rgarcia,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/9/2026 13:42,EVT-0207,10.10.2.18,rgarcia,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/9/2026 14:18,EVT-0208,10.10.2.15,admin,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/9/2026 14:23,EVT-0209,10.10.2.15,mcruz,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/9/2026 15:02,EVT-0210,10.10.2.31,mcruz,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/9/2026 15:27,EVT-0211,10.10.2.31,dlim,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/9/2026 15:39,EVT-0212,10.10.2.15,admin,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/9/2026 15:53,EVT-0213,10.10.2.22,mcruz,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/9/2026 18:17,EVT-0214,10.10.2.18,admin,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/9/2026 18:24,EVT-0215,10.10.2.15,mcruz,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/9/2026 18:26,EVT-0216,10.10.2.22,admin,CONFIG_CHANGE,SUCCESS,finmark_workstation_config.txt,Remote access enabled,EXCLUDED
+10/9/2026 18:26,EVT-0217,10.10.2.31,mcruz,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/9/2026 19:03,EVT-0218,10.10.2.57,asantos,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/9/2026 19:29,EVT-0219,10.10.2.44,admin,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/9/2026 19:42,EVT-0220,10.10.2.44,mcruz,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/9/2026 21:08,EVT-0221,10.10.2.57,rgarcia,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/9/2026 21:50,EVT-0222,10.10.2.31,dlim,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/9/2026 22:05,EVT-0223,10.10.2.57,dlim,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/9/2026 22:20,EVT-0224,10.10.2.15,jreyes,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/9/2026 22:34,EVT-0225,10.10.2.18,admin,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,DETECTED
+10/9/2026 22:40,EVT-0226,10.10.2.18,dlim,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/9/2026 23:09,EVT-0227,10.10.2.18,jreyes,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/9/2026 23:47,EVT-0228,10.10.2.44,asantos,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/10/2026 0:03,EVT-0229,10.10.2.31,mcruz,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/10/2026 0:37,EVT-0230,10.10.2.22,dlim,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,DETECTED
+10/10/2026 1:09,EVT-0231,10.10.2.22,asantos,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/10/2026 2:39,EVT-0232,10.10.2.18,rgarcia,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/10/2026 2:41,EVT-0233,10.10.2.44,mcruz,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/10/2026 2:46,EVT-0234,10.10.2.15,admin,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/10/2026 2:48,EVT-0235,10.10.2.31,dlim,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/10/2026 2:57,EVT-0236,10.10.2.57,mcruz,LOGOUT,SUCCESS,finance_shared,User logout successful,EXCLUDED
+10/10/2026 3:58,EVT-0237,10.10.2.57,dlim,LOGOUT,SUCCESS,finmark_workstation_config.txt,User logout successful,EXCLUDED
+10/10/2026 4:24,EVT-0238,10.10.2.22,rgarcia,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,DETECTED
+10/10/2026 4:24,EVT-0239,10.10.2.31,jreyes,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,DETECTED
+10/10/2026 4:36,EVT-0240,10.10.2.22,rgarcia,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/10/2026 5:07,EVT-0241,10.10.2.31,asantos,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/10/2026 5:35,EVT-0242,10.10.2.57,asantos,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/10/2026 6:20,EVT-0243,10.10.2.31,asantos,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/10/2026 6:21,EVT-0244,10.10.2.57,admin,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/10/2026 6:49,EVT-0245,10.10.2.31,admin,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/10/2026 8:02,EVT-0246,10.10.2.15,jreyes,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/10/2026 8:13,EVT-0247,10.10.2.15,rgarcia,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/10/2026 8:34,EVT-0248,10.10.2.15,jreyes,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/10/2026 8:38,EVT-0249,10.10.2.18,asantos,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/10/2026 9:26,EVT-0250,10.10.2.22,asantos,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/10/2026 10:14,EVT-0251,10.10.2.57,dlim,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/10/2026 10:29,EVT-0252,10.10.2.31,jreyes,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/10/2026 10:59,EVT-0253,10.10.2.57,asantos,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/10/2026 11:01,EVT-0254,10.10.2.57,mcruz,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/10/2026 11:20,EVT-0255,10.10.2.18,dlim,BACKUP,SUCCESS,finance_shared,Scheduled backup completed,EXCLUDED
+10/10/2026 11:47,EVT-0256,10.10.2.15,jreyes,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/10/2026 11:51,EVT-0257,10.10.2.15,rgarcia,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/10/2026 11:52,EVT-0258,10.10.2.44,admin,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/10/2026 12:05,EVT-0259,10.10.2.18,rgarcia,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/10/2026 12:25,EVT-0260,10.10.2.31,admin,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/10/2026 13:04,EVT-0261,10.10.2.31,mcruz,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/10/2026 13:14,EVT-0262,10.10.2.44,rgarcia,FILE_READ,SUCCESS,FIN-OPS-WS014,File read,EXCLUDED
+10/10/2026 13:49,EVT-0263,10.10.2.22,dlim,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/10/2026 14:18,EVT-0264,10.10.2.15,asantos,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/10/2026 14:21,EVT-0265,10.10.2.44,rgarcia,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/10/2026 15:40,EVT-0266,10.10.2.57,asantos,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/10/2026 15:54,EVT-0267,10.10.2.31,asantos,FILE_ACCESS,SUCCESS,payroll_records,Sensitive payroll resource accessed,EXCLUDED
+10/10/2026 15:55,EVT-0268,10.10.2.15,asantos,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/10/2026 16:08,EVT-0269,10.10.2.31,dlim,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/10/2026 16:17,EVT-0270,10.10.2.15,jreyes,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/10/2026 16:47,EVT-0271,10.10.2.15,dlim,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/10/2026 16:54,EVT-0272,10.10.2.22,dlim,LOGIN,SUCCESS,finmark_workstation_config.txt,User login successful,EXCLUDED
+10/10/2026 17:14,EVT-0273,10.10.2.15,jreyes,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/10/2026 18:08,EVT-0274,10.10.2.31,admin,FILE_ACCESS,SUCCESS,finmark_workstation_config.txt,File accessed,EXCLUDED
+10/10/2026 19:39,EVT-0275,10.10.2.44,mcruz,LOGOUT,SUCCESS,payroll_records,User logout successful,EXCLUDED
+10/10/2026 20:00,EVT-0276,10.10.2.31,asantos,LOGIN,SUCCESS,finance_shared,User login successful,EXCLUDED
+10/10/2026 20:54,EVT-0277,10.10.2.57,asantos,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/10/2026 21:12,EVT-0278,10.10.2.44,admin,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/10/2026 22:38,EVT-0279,10.10.2.22,asantos,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/10/2026 22:41,EVT-0280,10.10.2.15,asantos,LOGIN,SUCCESS,payroll_records,User login successful,DETECTED
+10/10/2026 22:46,EVT-0281,10.10.2.15,mcruz,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/10/2026 23:01,EVT-0282,10.10.2.57,jreyes,FILE_READ,SUCCESS,payroll_records,File read,EXCLUDED
+10/10/2026 23:39,EVT-0283,10.10.2.57,jreyes,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/10/2026 23:59,EVT-0284,10.10.2.31,rgarcia,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/11/2026 0:02,EVT-0285,10.10.2.44,asantos,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/11/2026 0:05,EVT-0286,10.10.2.18,mcruz,FILE_ACCESS,SUCCESS,payroll_records,File accessed,EXCLUDED
+10/11/2026 0:10,EVT-0287,10.10.2.22,jreyes,BACKUP,SUCCESS,payroll_records,Scheduled backup completed,EXCLUDED
+10/11/2026 1:18,EVT-0288,10.10.2.57,rgarcia,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/11/2026 2:21,EVT-0289,10.10.2.57,asantos,LOGIN,SUCCESS,payroll_records,User login successful,DETECTED
+10/11/2026 2:28,EVT-0290,10.10.2.18,dlim,LOGIN,SUCCESS,finance_shared,User login successful,DETECTED
+10/11/2026 3:30,EVT-0291,10.10.2.22,jreyes,LOGOUT,SUCCESS,FIN-OPS-WS014,User logout successful,EXCLUDED
+10/11/2026 3:47,EVT-0292,10.10.2.44,jreyes,FILE_READ,SUCCESS,finmark_workstation_config.txt,File read,EXCLUDED
+10/11/2026 3:52,EVT-0293,10.10.2.31,dlim,FILE_ACCESS,SUCCESS,finance_shared,File accessed,EXCLUDED
+10/11/2026 4:05,EVT-0294,10.10.2.22,rgarcia,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/11/2026 4:38,EVT-0295,10.10.2.22,mcruz,FILE_ACCESS,SUCCESS,FIN-OPS-WS014,File accessed,EXCLUDED
+10/11/2026 5:01,EVT-0296,10.10.2.57,rgarcia,FILE_READ,SUCCESS,finance_shared,File read,EXCLUDED
+10/11/2026 5:36,EVT-0297,10.10.2.15,admin,LOGIN,SUCCESS,FIN-OPS-WS014,User login successful,EXCLUDED
+10/11/2026 6:04,EVT-0298,10.10.2.15,rgarcia,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
+10/11/2026 6:49,EVT-0299,10.10.2.31,dlim,BACKUP,SUCCESS,FIN-OPS-WS014,Scheduled backup completed,EXCLUDED
+10/11/2026 7:30,EVT-0300,10.10.2.31,rgarcia,BACKUP,SUCCESS,finmark_workstation_config.txt,Scheduled backup completed,EXCLUDED
