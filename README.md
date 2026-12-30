@@ -3,16 +3,19 @@ This repository contains the Python-based security automation tool package made 
 
 | Subject | Course Mentor | Section | Group Name | Group Members |
 | :-----: | :-----------: | :-----: | :--------: | :-----------: |
-| MO-IT142: Security Script Programming | Mr. Glenn Salaguste  | S3101 | Team Scripters | Jonalyn Tumpong <br><br> Kelsy Martinez <br><br> Gabriel Josemaria Ledesma |
+| MO-IT142: Security Script Programming | Mr. Glenn Salaguste  | S3101 | Team Scripters | Gabriel Josemaria Ledesma <br><br> Jonalyn Tumpong <br><br> Kelsy Martinez  |
 
-## Test Cases (Scripts)
+## Scripts for Test Cases
 
 ### Milestone 1
 #### Test Case 001: System Security Audit and File Integrity
 - Status: Completed & uploaded in this repository with its own subfolder.
 
 #### Test Case 002: Security Log Analyzer
-- Status: In progress.
+- Status: Completed & uploaded in this repository with its own subfolder.
+
+#### System Security Automation (Milestone 1)
+- Status: Not yet started.
 
 ---
 
